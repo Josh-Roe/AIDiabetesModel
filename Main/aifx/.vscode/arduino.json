@@ -1,0 +1,7 @@
+{
+    "sketch": "..\\..\\Documents\\PlatformIO\\Projects\\240621-230920-nanoatmega328\\src\\DiabetesArduino.ino",
+    "output": "build",
+    "configuration": "cpu=atmega328",
+    "board": "arduino:avr:nano",
+    "port": "COM5"
+}
